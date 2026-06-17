@@ -53,9 +53,10 @@ if (guest) {
     const guestElement = document.getElementById("guest");
 
     if (guestElement) {
-
         guestElement.innerHTML =
-            "Kepada Yth.<br>" + decodeURIComponent(guest);
+            "Kepada Yth.<br><strong>" +
+            decodeURIComponent(guest) +
+            "</strong>";
     }
 }
 
