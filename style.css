@@ -1,0 +1,13 @@
+
+body{margin:0;font-family:Arial;background:#f6f6f1;color:#333}
+.cover{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:url('assets/cover.jpg') center/cover;z-index:9}
+.box{background:rgba(255,255,255,.9);padding:30px;border-radius:20px;text-align:center}
+.hero{height:100vh;background:url('assets/bg-main.jpg') center/cover;display:flex;align-items:center;justify-content:center}
+.overlay{background:rgba(0,0,0,.45);padding:40px;color:#fff;text-align:center}
+.section{padding:60px 20px;max-width:1100px;margin:auto;text-align:center}
+.couple{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.couple img{width:220px;height:220px;object-fit:cover;border-radius:50%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.gallery img{width:100%;height:280px;object-fit:cover;border-radius:12px}
+.btn,button{padding:12px 20px;background:#738a6e;color:#fff;text-decoration:none;border:none;border-radius:10px}
+footer{background:#738a6e;color:#fff;padding:20px;text-align:center}
