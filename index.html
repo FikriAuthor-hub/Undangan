@@ -1,44 +1,298 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wedding of Fikri & Maudy</title><link rel="stylesheet" href="style.css"></head>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Of Fikri & Maudy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
 <body>
-<div id="cover" class="cover"><div class="box">
-<h3>The Wedding Of</h3><h1>Fikri & Maudy</h1><p id="guest">Kepada Tamu Undangan</p>
-<button onclick="openInvite()">Buka Undangan</button></div></div>
 
-<section class="hero"><div class="overlay">
-<h1>Muhammad Fikri Author Barid & Maudy Fadilah</h1>
-<p>26 Juni 2026 • Guci, Tegal</p></div></section>
+<div class="cover" id="cover">
 
-<section class="section"><h2>Assalamu'alaikum Wr. Wb.</h2>
-<p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara pernikahan kami.</p></section>
+    <div class="cover-card">
 
-<section class="section"><h2>Menuju Hari Bahagia</h2><div id="countdown"></div></section>
+        <h4>The Wedding Of</h4>
 
-<section class="section"><h2>Mempelai</h2>
-<div class="couple">
-<div><img src="assets/gallery3.jpg"><h3>Muhammad Fikri Author Barid</h3><p>Putra dari Abdul Ghoni Munsif & Nur Azizah</p></div>
-<div><img src="assets/gallery1.jpg"><h3>Maudy Fadilah</h3><p>Putri dari H. Sueb Pujianto & Hj. Muryamah</p></div>
-</div></section>
+        <h1>Fikri & Maudy</h1>
 
-<section class="section"><h2>Acara</h2>
-<p>Akad Nikah: Jumat, 26 Juni 2026 - 09.00 WIB</p>
-<p>Resepsi: Jumat, 26 Juni 2026 - 11.00 WIB</p></section>
+        <p id="guest">Kepada Tamu Undangan</p>
 
-<section class="section"><h2>Galeri</h2>
-<div class="gallery">
-<img src="assets/gallery1.jpg"><img src="assets/gallery2.jpg">
-<img src="assets/gallery3.jpg"><img src="assets/gallery4.jpg">
-</div></section>
+        <button onclick="openInvitation()">
+            Buka Undangan
+        </button>
 
-<section class="section"><h2>Lokasi Acara</h2>
-<p>Desa Guci Indah, Kecamatan Bumijawa, Kabupaten Tegal</p>
-<p><b>NOTE:</b> Ganti link Maps pada tombol di bawah dengan lokasi asli.</p>
-<a class="btn" href="https://maps.app.goo.gl/tQY62HmtgL97jdXa7" target="_blank">Buka Google Maps</a>
+    </div>
+
+</div>
+
+<audio id="music" loop>
+    <source src="assets/Janji di Tengah Waktu (1).mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <span class="subtitle">The Wedding Of</span>
+
+        <h1>
+            Muhammad Fikri
+            <span>&</span>
+            Maudy Fadilah
+        </h1>
+
+        <p>26 Juni 2026</p>
+
+        <a href="#couple" class="btn-primary">
+            Lihat Undangan
+        </a>
+    </div>
 </section>
 
-<section class="section"><h2>RSVP</h2>
-<a class="btn" href="https://wa.me/62851615502210" target="_blank">Konfirmasi via WhatsApp</a></section>
+<section class="welcome" data-aos="fade-up">
 
-<footer>Fikri & Maudy ♥</footer>
-<script src="script.js"></script></body></html>
+    <h2>Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+
+    <p>
+        Dengan memohon rahmat dan ridho Allah SWT,
+        kami mengundang Bapak/Ibu/Saudara/i
+        untuk hadir dalam acara pernikahan kami.
+    </p>
+
+</section>
+
+<section class="countdown-section">
+
+    <h2>Menuju Hari Bahagia</h2>
+
+    <div class="countdown-grid">
+
+        <div class="count-card">
+            <span id="days">00</span>
+            <p>Hari</p>
+        </div>
+
+        <div class="count-card">
+            <span id="hours">00</span>
+            <p>Jam</p>
+        </div>
+
+        <div class="count-card">
+            <span id="minutes">00</span>
+            <p>Menit</p>
+        </div>
+
+        <div class="count-card">
+            <span id="seconds">00</span>
+            <p>Detik</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="couple">
+
+    <div class="person">
+
+        <img src="assets/groom.jpg">
+
+        <h3>Muhammad Fikri Author Barid</h3>
+
+        <p>
+            Putra dari
+            <br>
+            Abdul Ghoni Munsif
+            <br>
+            &
+            <br>
+            Nur Azizah
+        </p>
+
+    </div>
+
+    <div class="love-icon">♡</div>
+
+    <div class="person">
+
+        <img src="assets/bride.jpg">
+
+        <h3>Maudy Fadilah</h3>
+
+        <p>
+            Putri dari
+            <br>
+            H. Sueb Pujianto
+            <br>
+            &
+            <br>
+            Hj. Muryamah
+        </p>
+
+    </div>
+
+</section>
+
+<section class="story">
+
+    <h2>Our Story</h2>
+
+    <div class="story-card">
+
+        <h3>Pertemuan</h3>
+
+        <p>
+            Takdir mempertemukan kami dalam perjalanan hidup
+            yang sederhana namun penuh makna.
+        </p>
+
+    </div>
+
+    <div class="story-card">
+
+        <h3>Lamaran</h3>
+
+        <p>
+            Dengan restu keluarga, kami melangkah menuju
+            ikatan yang lebih serius.
+        </p>
+
+    </div>
+
+    <div class="story-card">
+
+        <h3>Pernikahan</h3>
+
+        <p>
+            InsyaAllah pada 26 Juni 2026 kami akan mengikat janji suci.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="event-section">
+
+    <div class="card">
+
+        <h3>Akad Nikah</h3>
+
+        <p>Jumat, 26 Juni 2026</p>
+
+        <p>09.00 WIB</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Resepsi</h3>
+
+        <p>Jumat, 26 Juni 2026</p>
+
+        <p>11.00 WIB - Selesai</p>
+
+    </div>
+
+</section>
+
+<section class="gallery-section">
+
+    <h2>Galeri</h2>
+
+    <div class="gallery">
+
+        <img src="assets/gallery1.jpg">
+        <img src="assets/gallery2.jpg">
+        <img src="assets/gallery3.jpg">
+        <img src="assets/gallery4.jpg">
+
+    </div>
+
+</section>
+
+<section class="location">
+
+    <h2>Lokasi Acara</h2>
+
+    <p>
+        Jl. Raya Menganti,
+        Kecamatan Menganti,
+        Kabupaten Gresik,
+        Jawa Timur
+    </p>
+
+    <a
+            href="https://maps.app.goo.gl/tQY62HmtgL97jdXa7"
+            target="_blank"
+            class="btn"
+    >
+        Buka Google Maps
+    </a>
+
+</section>
+
+<section class="gift">
+
+    <h2>Wedding Gift</h2>
+
+    <div class="gift-card">
+
+        <p>BCA</p>
+
+        <h3>714-703-0477</h3>
+
+        <p>Muhammad Fikri Author Barid</p>
+
+        <button onclick="copyRek()">
+            Salin Nomor
+        </button>
+
+    </div>
+
+</section>
+
+<section class="rsvp">
+
+    <h2>Konfirmasi Kehadiran</h2>
+
+    <a
+            href="https://wa.me/62851615502210"
+            target="_blank"
+            class="btn"
+    >
+        RSVP WhatsApp
+    </a>
+
+</section>
+
+<footer>
+
+    <h2>Fikri & Maudy</h2>
+
+    <p>Terima kasih atas doa dan kehadirannya</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+    AOS.init({
+    duration:1200,
+    once:true
+    });
+</script>
+
+</body>
+</html>
